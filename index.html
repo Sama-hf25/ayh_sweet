@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>آيه سويت | Ayh Sweet: وراء كل كوكي سر</title>
+<meta name="description" content="نموذج تفاعلي لآيه سويت من صلالة: كوكيز على وجه الورقة، ودورات تدريبية على ظهرها.">
+<meta name="theme-color" content="#f3c3cc">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marhey:wght@400;500;600;700&family=Playpen+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="is-intro">
+
+<!-- رسمة الدب المستوحاة من الشعار -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="bear" viewBox="0 0 200 210">
+    <g fill="#fff" stroke="#3b211a" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M62 120C40 118 24 100 14 88c-8 6-10 18-4 28 10 16 28 26 48 30M138 120c22-2 38-20 48-32 8 6 10 18 4 28-10 16-28 26-48 30"/>
+      <path d="M60 118c-10 26-10 54-6 78 1 8 30 9 34 0l2-8h20l2 8c4 9 33 8 34 0 4-24 4-52-6-78z"/>
+      <circle cx="52" cy="28" r="17"/><circle cx="148" cy="28" r="17"/>
+      <path d="M100 18c40 0 64 24 64 55s-26 52-64 52-64-21-64-52 24-55 64-55z"/>
+    </g>
+    <circle cx="52" cy="28" r="8" fill="#f6c6cf"/><circle cx="148" cy="28" r="8" fill="#f6c6cf"/>
+    <path d="M78 138h44c8 0 10 8 10 20s-4 22-10 22H78c-6 0-10-10-10-22s2-20 10-20z" fill="#f8d5db" stroke="#3b211a" stroke-width="3.5"/>
+    <ellipse cx="62" cy="86" rx="10" ry="6" fill="#f9c9d1"/><ellipse cx="138" cy="86" rx="10" ry="6" fill="#f9c9d1"/>
+    <path d="M62 72c4-7 13-7 17 0" fill="none" stroke="#3b211a" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="130" cy="70" r="6.5" fill="#3b211a"/><circle cx="132" cy="68" r="2" fill="#fff"/>
+    <ellipse cx="100" cy="80" rx="8" ry="6" fill="#3b211a"/>
+    <path d="M86 90c5 8 11 6 14 0 3 6 9 8 14 0" fill="none" stroke="#3b211a" stroke-width="4" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<div id="world">
+  <!-- الصينية تحت الورقة -->
+  <div class="tray" aria-hidden="true">
+    <div class="tray-secret">
+      <p>السر في ظهر الورقة</p>
+      <svg class="tray-bear"><use href="#bear"/></svg>
+    </div>
+  </div>
+
+  <!-- وجه الورقة: المتجر -->
+  <div class="clip" id="clipShop">
+    <main class="face face-shop" id="faceShop" aria-label="المتجر">
+      <section class="sheet">
+        <header class="sheet-head">
+          <h1 id="greet">صباح الخير من صلالة</h1>
+          <p>المسي قطعة لتكسريها، أو اسحبيها إلى العلبة</p>
+        </header>
+        <div class="grid" id="shopGrid"></div>
+      </section>
+    </main>
+    <i class="fold-shade" aria-hidden="true"></i>
+  </div>
+
+  <!-- ظهر الورقة: الأكاديمية -->
+  <div class="clip" id="clipAcademy" hidden>
+    <main class="face face-academy" id="faceAcademy" aria-label="الدورات التدريبية">
+      <section class="sheet">
+        <header class="sheet-head">
+          <h2>وراء كل كوكي سر</h2>
+          <p id="bakeHint">المسي أي رسمة لتخبزيها</p>
+        </header>
+        <div class="grid grid-back" id="academyGrid"></div>
+        <p class="back-note" id="backNote" aria-live="polite"><b>دورة الكوكيز، 8 أنواع.</b> للمبتدئات وصاحبات المشاريع والتوريد، مع متابعة 30 يومًا. تجدين بقية الدورات والمنهج كاملًا في الأسفل.</p>
+      </section>
+
+      <section class="courses-sec" id="courses" aria-labelledby="crsT">
+        <h2 id="crsT">علبة الوصفات: كل الدورات</h2>
+        <p>اسحبي البطاقة لرؤية التالية، والمسيها لتنقلب</p>
+        <div class="deck" id="deck" aria-hidden="true"></div>
+        <div class="deck-act">
+          <button class="btn-line" id="deckFlip" type="button">المحتوى</button>
+          <button class="btn" id="deckAdd" type="button"></button>
+        </div>
+        <p class="deck-live" id="deckLive" aria-live="polite"></p>
+        <ul class="index" id="crsIndex"></ul>
+        <div class="bundle" id="bundle">
+          <h3>باقة الثلاث دورات</h3>
+          <p>الكلاسيك + كب كوكيز + كيك الكوكيز، ومعها دورة الدبل شوكولاتة بخصم 20%.</p>
+          <button class="btn" id="bundleAdd" type="button"></button>
+        </div>
+        <small class="demo" id="offerNote"></small>
+      </section>
+
+      <section class="timer-sec" aria-labelledby="timerT">
+        <h2 id="timerT">منهج دورة الـ 8 أنواع: أديري المؤقت وشاهديها تنضج</h2>
+        <div class="bake-stage" id="bakeStage" aria-hidden="true">
+          <i class="st-glow"></i>
+          <div class="st-ing" id="stIng">
+            <svg viewBox="0 0 80 60" data-x="-104" data-y="-62"><path d="M4 54C14 20 28 6 40 6s26 14 36 48z" fill="#fffaf0" stroke="#4a2a1c" stroke-width="2.5"/><path d="M24 34c8-6 14-2 20-8" fill="none" stroke="#d9c9ae" stroke-width="3" stroke-linecap="round"/></svg>
+            <svg viewBox="0 0 80 60" data-x="104" data-y="-58"><path d="M8 24 26 10h48L58 24z" fill="#ffe9a3" stroke="#4a2a1c" stroke-width="2.5" stroke-linejoin="round"/><path d="M8 24h50v26H8z" fill="#ffdc78" stroke="#4a2a1c" stroke-width="2.5" stroke-linejoin="round"/><path d="m58 24 16-14v25L58 50z" fill="#eec25a" stroke="#4a2a1c" stroke-width="2.5" stroke-linejoin="round"/></svg>
+            <svg viewBox="0 0 80 60" data-x="-110" data-y="46"><ellipse cx="40" cy="31" rx="21" ry="27" fill="#fff6ea" stroke="#4a2a1c" stroke-width="2.5"/><path d="M30 18c4-6 8-7 12-7" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+            <svg viewBox="0 0 80 60" data-x="108" data-y="50"><rect x="14" y="8" width="52" height="44" rx="4" fill="#5a2f1f" stroke="#321a12" stroke-width="2.5"/><path d="M40 8v44M14 30h52" stroke="#321a12" stroke-width="2.5"/><path d="M19 13h16v12H19z" fill="#7b4630"/></svg>
+            <svg viewBox="0 0 80 60" data-x="0" data-y="92"><path d="M6 54c8-26 20-38 34-38s26 12 34 38z" fill="#a8713d" stroke="#4a2a1c" stroke-width="2.5"/><g fill="#d49a5c"><circle cx="30" cy="38" r="2.5"/><circle cx="44" cy="30" r="2.5"/><circle cx="52" cy="44" r="2.5"/><circle cx="38" cy="48" r="2"/></g></svg>
+          </div>
+          <div class="st-cookie" id="stCookie">
+            <img src="assets/dough.webp" alt="" class="st-dough">
+            <img src="assets/lotus.webp" alt="" class="st-baked">
+            <i class="st-frost"></i>
+            <svg class="st-fill" viewBox="0 0 200 200"><path d="M100 34c26-6 38 14 54 22s14 34 6 50-6 38-28 42-34 14-54 4-40-10-44-36 2-34 14-50 28-26 52-32z" fill="#5f2f1b"/><path d="M70 74c12-14 30-20 48-14" fill="none" stroke="#9a5b3d" stroke-width="7" stroke-linecap="round"/></svg>
+          </div>
+          <div class="st-wrap" id="stWrap"><img src="assets/logo.png" alt=""></div>
+        </div>
+        <div class="step-text" aria-live="polite"><h3 id="stepT"></h3><p id="stepP"></p></div>
+        <div class="dial" id="dial" role="slider" tabindex="0" aria-label="مراحل الدورة" aria-valuemin="1" aria-valuemax="6" aria-valuenow="1">
+          <div class="dial-ticks" id="dialTicks"></div>
+          <div class="dial-knob" id="dialKnob"><i></i></div>
+        </div>
+        <ol class="steps" id="steps"></ol>
+      </section>
+
+      <section class="crumbs-sec">
+        <h2>أكثر من 3,000 متدربة ومتدرب</h2>
+        <p>كل فتاتة في هذه الرسمة تمثل شخصًا. حرّكيها بإصبعك وستعود إلى مكانها.</p>
+        <canvas id="crumbs" role="img" aria-label="ثلاثة آلاف فتاتة كوكيز تشكّل دب آيه سويت"></canvas>
+        <button class="btn-line" id="crumbsBtn" type="button">غيّري الشكل</button>
+      </section>
+
+      <section class="how-sec">
+        <h2>كيف تسير الدورة؟</h2>
+        <dl>
+          <div><dt>ماذا سأستلم؟</dt><dd>فيديوهات مسجلة ووصفات مكتوبة على تيليجرام. تصلك كاملة وتبقى معك دائمًا.</dd></div>
+          <div><dt>كيف تكون المتابعة؟</dt><dd>متابعة فردية عبر واتساب: 30 يومًا لدورة الـ 8 أنواع، و15 يومًا لدورات الكلاسيك والكب والكيك والدبل شوكولاتة. أرسلي تطبيقك أو سؤالك في الوقت الذي يناسبك.</dd></div>
+          <div><dt>هل الدورات متاحة خارج عُمان؟</dt><dd>نعم، الدورات متاحة لجميع الدول، ووسائل الدفع متوفرة لمعظمها.</dd></div>
+          <div><dt>هل يمكنني الدفع على دفعتين؟</dt><dd>نعم، ويصلك رابط الدورة بعد اكتمال الدفع.</dd></div>
+        </dl>
+      </section>
+
+      <section class="molten" id="molten">
+        <div class="molten-flood" id="moltenFlood" aria-hidden="true"><svg viewBox="0 0 200 200"><path d="M100 6c24-6 40 10 58 22s36 30 34 56-2 42-16 62-32 44-60 46-46-4-68-20S6 134 8 104s6-46 26-66S76 12 100 6z"/></svg></div>
+        <span class="badge">قريبًا / للاستفسار</span>
+        <h2>دورة المولتن كوكيز الاحترافية</h2>
+        <p class="molten-a" id="moltenHint">اضغطي مطولًا على الكوكي حتى تذوب</p>
+        <button class="molten-cookie" id="moltenBtn" type="button" aria-label="اضغطي مطولًا لإذابة الشوكولاتة"><img src="assets/molten.webp" alt="كوكيز مولتن بحشوة شوكولاتة"></button>
+        <div class="molten-b" id="moltenB">
+          <p>قلب ذائب وحواف دائرية مرتبة. للسعر والموعد، تواصلي معنا عبر واتساب.</p>
+          <button class="btn" id="moltenAsk" type="button">استفسري عن دورة المولتن</button>
+        </div>
+      </section>
+
+      <footer class="foot">
+        <img src="assets/logo.png" alt="شعار آيه سويت" width="84" height="84">
+        <p>صلالة، سلطنة عُمان</p>
+        <nav aria-label="روابط التواصل">
+          <a href="https://www.instagram.com/ayh_sweet" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.threads.net/@ayh_sweet" target="_blank" rel="noopener">Threads</a>
+          <a href="https://wa.me/96894916663" target="_blank" rel="noopener"><bdi dir="ltr">+968 9491 6663</bdi></a>
+        </nav>
+        <small id="footDemo">هذا نموذج تجريبي للعرض، بلا دفع إلكتروني، ولا يُرسل أي طلب إلا عندما ترسلينه بنفسك عبر واتساب.</small>
+        <small>في مرحلة لاحقة، وبعد اعتماد آلية واتساب، يمكن ربط متابعة الطلبات والتسجيل بجداول Google.</small>
+        <button class="btn-line" id="replay" type="button">العودة إلى الفرن</button>
+      </footer>
+    </main>
+    <i class="fold-shade" aria-hidden="true"></i>
+  </div>
+</div>
+
+<!-- شريط أعلى ثابت -->
+<header class="bar" id="bar">
+  <button class="bar-logo" id="barLogo" type="button" aria-label="الدب"><img src="assets/logo.png" alt="آيه سويت"></button>
+  <div class="seg" role="tablist" aria-label="وجه الورقة أو ظهرها">
+    <i id="segPill" aria-hidden="true"></i>
+    <button role="tab" id="tabShop" aria-selected="true" aria-controls="faceShop" type="button">المتجر</button>
+    <button role="tab" id="tabAcademy" aria-selected="false" aria-controls="faceAcademy" type="button">الدورات</button>
+  </div>
+  <button class="bar-snd" id="snd" type="button" aria-pressed="false" aria-label="الصوت">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v4h4l5 4V6L8 10z"/><path class="on" d="M16.5 9a4 4 0 0 1 0 6M19 6.5a8 8 0 0 1 0 11"/><path class="off" d="m17 10 4 4m0-4-4 4"/></svg>
+  </button>
+</header>
+
+<!-- الطرف المثني -->
+<button class="corner" id="corner" type="button" aria-label="اقلبي الورقة"><span id="cornerLabel">اقلبيها</span></button>
+
+<!-- مشهد الكوكي -->
+<section class="detail" id="detail" role="dialog" aria-modal="true" aria-labelledby="dName" hidden>
+  <div class="stain" id="stain"><svg viewBox="0 0 200 200"><path d="M100 6c24-6 40 10 58 22s36 30 34 56-2 42-16 62-32 44-60 46-46-4-68-20S6 134 8 104s6-46 26-66S76 12 100 6z"/></svg></div>
+  <button class="d-close" id="dClose" type="button">إعادة إلى الصينية</button>
+  <canvas id="dCanvas" aria-hidden="true"></canvas>
+  <p class="d-hint" id="dHint">اسحبي الجانبين لكسرها</p>
+  <div class="d-info" id="dInfo">
+    <div class="d-title">
+      <button type="button" id="dPrev" aria-label="القطعة السابقة"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+      <div><h2 id="dName"></h2><p id="dLine"></p></div>
+      <button type="button" id="dNext" aria-label="القطعة التالية"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+    </div>
+    <p class="nuts" id="dNuts" hidden>يحتوي على مكسرات</p>
+    <div class="fills" id="dFills" role="radiogroup" aria-label="الحشوة"></div>
+    <button class="btn" id="dAdd" type="button">أضيفيها إلى العلبة</button>
+    <button class="link" id="dLearn" type="button">أريد تعلّم طريقتها</button>
+  </div>
+</section>
+
+<!-- العلبة الصغيرة -->
+<div class="dock" id="dock">
+  <button class="dock-box" id="dockBox" type="button">
+    <span class="dock-tray" id="dockTray" aria-hidden="true"></span>
+    <span class="dock-text"><b>علبتك</b><small id="dockCount">فارغة</small></span>
+  </button>
+  <button class="dock-course" id="dockCourse" type="button"><b id="dcT"></b><small id="dcS"></small></button>
+</div>
+
+<!-- العلبة الكبيرة -->
+<section class="boxview" id="boxview" role="dialog" aria-modal="true" aria-labelledby="bvT" hidden>
+  <div class="bv-in">
+    <button class="d-close" id="bvClose" type="button">أكملي الاختيار</button>
+    <h2 id="bvT">علبتك</h2>
+    <p id="bvMsg" aria-live="polite"></p>
+    <div class="carton-wrap">
+      <div class="carton" id="carton">
+        <div class="slots" id="slots"></div>
+        <div class="lid" id="lid"><span class="lid-in"></span><span class="lid-out"><img src="assets/logo.png" alt="" id="lidSticker"></span></div>
+      </div>
+    </div>
+    <div class="sizes" role="radiogroup" aria-label="حجم العلبة" id="sizes"></div>
+    <button class="btn" id="bvGo" type="button">أغلقي العلبة واطلبي</button>
+    <small class="demo">نموذج تجريبي بلا دفع. الأحجام للعرض، ويؤكَّد السعر عبر واتساب. لديك حساسية؟ اذكريها في الملاحظة.</small>
+  </div>
+</section>
+
+<!-- نموذج الطلب / الاستفسار -->
+<dialog class="ticket" id="ticket" aria-labelledby="tkT">
+  <form method="dialog" id="tkForm" autocomplete="off">
+    <button class="d-close" value="cancel" formnovalidate>إغلاق</button>
+    <h2 id="tkT"></h2>
+    <p class="demo" id="tkDemo">نموذج تجريبي بلا دفع إلكتروني. لا تُرسل الرسالة إلا عندما تضغطين «إرسال» بنفسك في واتساب.</p>
+    <fieldset class="f-tabs" id="tkCourses"><legend>الدورات</legend></fieldset>
+    <p class="tk-sum" id="tkSum" aria-live="polite"></p>
+    <label class="f">الاسم<input id="fName" name="n" maxlength="40" placeholder="مثال: مريم"></label>
+    <label class="f" id="phoneF" hidden>رقم الواتساب<input id="fPhone" name="w" type="tel" inputmode="tel" dir="ltr" maxlength="20" placeholder="9XXX XXXX"></label>
+    <label class="f"><span id="fPlaceL"></span><input id="fPlace" name="p" maxlength="60"></label>
+    <fieldset class="f-lvl" id="tkLevel"><legend>مستواك</legend>
+      <label><input type="radio" name="lvl" value="مبتدئة" checked><span>مبتدئة</span></label>
+      <label><input type="radio" name="lvl" value="لدي مشروع منزلي"><span>لدي مشروع منزلي</span></label>
+      <label><input type="radio" name="lvl" value="أرغب في التوريد للمحلات"><span>أرغب في التوريد للمحلات</span></label>
+    </fieldset>
+    <label class="f"><span id="fNoteL"></span><textarea id="fNote" name="t" rows="2" maxlength="200"></textarea></label>
+    <button type="button" class="btn" id="saveBtn" hidden></button>
+    <p class="save-msg" id="saveMsg" role="status"></p>
+    <div class="wa" aria-live="off"><p id="waMsg"></p></div>
+    <div class="tk-act">
+      <button type="button" class="btn" id="copyBtn">نسخ الرسالة</button>
+      <a class="btn btn-wa" id="waLink" target="_blank" rel="noopener">فتح في واتساب</a>
+    </div>
+  </form>
+</dialog>
+
+<div class="toast" id="toast" role="status"><svg><use href="#bear"/></svg><span></span></div>
+
+<!-- المشهد الأول: فرن وضباب -->
+<section class="oven" id="oven" aria-label="مقدمة">
+  <i class="oven-dark" id="ovenDark"></i>
+  <div class="door" id="door">
+    <div class="knobs" aria-hidden="true"><i></i><i></i><b>آيه سويت</b><i></i><i></i></div>
+    <button class="handle" id="handle" type="button" aria-label="افتحي باب الفرن"></button>
+    <div class="glass" id="glass"><canvas id="fog"></canvas></div>
+    <p class="oven-line" id="ovenLine"><b>ضباب خريف صلالة غطّى الزجاج</b><span>امسحي الضباب بإصبعك</span></p>
+  </div>
+  <button class="skip" id="skip" type="button">تخطي</button>
+</section>
+
+<noscript><p style="position:fixed;inset:auto 0 0;background:#fff;padding:1rem;z-index:99">تحتاج هذه التجربة إلى JavaScript. تواصلي معنا عبر واتساب: +968 9491 6663</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>
